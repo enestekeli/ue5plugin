@@ -15,7 +15,10 @@ Nwiro olmadan doğrudan UE içinde çalışan temel MCP server plugin.
 
 ## Tool Durumu
 - `tools/list`: `Resources/tool_catalog.json` içinden 210 tool yayınlar.
-- Durum notu (2026-05-11): Gerçek implement edilmiş tool sayısı `60`.
+- Güncel durum (2026-05-23):
+  - Toplam tool: `210`
+  - Gerçek implementasyon: `120` (`implemented-210.txt`)
+  - Placeholder: `90` (`placeholders-210.txt`)
 - Şu an gerçek implementasyon:
   - `get_level_info`
   - `get_level_actors`
