@@ -1,0 +1,670 @@
+﻿{
+    "summary":  {
+                    "total":  132,
+                    "pass":  12,
+                    "fail":  120,
+                    "timestamp":  "2026-05-13T21:39:29"
+                },
+    "results":  [
+                    {
+                        "tool":  "read_blueprint",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_blueprint\"}"
+                    },
+                    {
+                        "tool":  "edit_blueprint",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"edit_blueprint\"}"
+                    },
+                    {
+                        "tool":  "find_blueprint_nodes",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"find_blueprint_nodes\"}"
+                    },
+                    {
+                        "tool":  "set_cdo_property",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"set_cdo_property\"}"
+                    },
+                    {
+                        "tool":  "set_game_mode",
+                        "pass":  false,
+                        "detail":  "{\"success\":false}"
+                    },
+                    {
+                        "tool":  "set_project_settings",
+                        "pass":  false,
+                        "detail":  "{\"success\":false}"
+                    },
+                    {
+                        "tool":  "inspect_material",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "inspect_material_graph",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "create_material_instance",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"create_material_instance\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "apply_material",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "duplicate_blueprint",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"duplicate_blueprint\"}"
+                    },
+                    {
+                        "tool":  "delete_actor",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"deleted\":\"SCN_A\"}"
+                    },
+                    {
+                        "tool":  "transform_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "get_actor_property",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "set_actor_property",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "write_file",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"path\":\"/Game/SCN/BP_SCN_A.BP_SCN_A\"}"
+                    },
+                    {
+                        "tool":  "read_file",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"path\":\"/Game/SCN/BP_SCN_A.BP_SCN_A\",\"content\":\"\"}"
+                    },
+                    {
+                        "tool":  "rename_file",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"from\":\"C:/Users/Windows/Documents/Unreal Projects/MyProject2/\",\"to\":\"C:/Users/Windows/Documents/Unreal Projects/MyProject2/\"}"
+                    },
+                    {
+                        "tool":  "add_interface",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_interface\"}"
+                    },
+                    {
+                        "tool":  "remove_interface",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"remove_interface\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "reparent_blueprint",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"tool\":\"reparent_blueprint\",\"message\":\"path must point to a Blueprint asset\"}"
+                    },
+                    {
+                        "tool":  "remove_component",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "edit_component",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "delete_material",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"delete_material\"}"
+                    },
+                    {
+                        "tool":  "delete_expression",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"delete_expression\"}"
+                    },
+                    {
+                        "tool":  "duplicate_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "rename_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "attach_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "detach_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "select_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "read_asset",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"name\":\"DefaultTexture\",\"path\":\"/Engine/EngineResources/DefaultTexture.DefaultTexture\",\"class\":\"/Script/Engine.Texture2D\",\"package\":\"/Engine/EngineResources/Default"
+                    },
+                    {
+                        "tool":  "get_asset_thumbnail",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"get_asset_thumbnail\"}"
+                    },
+                    {
+                        "tool":  "play_in_editor",
+                        "pass":  false,
+                        "detail":  "{\"success\":false}"
+                    },
+                    {
+                        "tool":  "stop_pie",
+                        "pass":  false,
+                        "detail":  "{\"success\":false}"
+                    },
+                    {
+                        "tool":  "read_data_table",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"read_data_table\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "import_data_table_json",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"import_data_table_json\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "create_montage",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"create_montage\"}"
+                    },
+                    {
+                        "tool":  "read_montage",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_montage\"}"
+                    },
+                    {
+                        "tool":  "add_montage_section",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_montage_section\"}"
+                    },
+                    {
+                        "tool":  "link_montage_sections",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"link_montage_sections\"}"
+                    },
+                    {
+                        "tool":  "add_montage_notify",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_montage_notify\"}"
+                    },
+                    {
+                        "tool":  "read_anim_blueprint",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"read_anim_blueprint\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "add_sequence_binding",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_sequence_binding\"}"
+                    },
+                    {
+                        "tool":  "add_sequence_keyframe",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_sequence_keyframe\"}"
+                    },
+                    {
+                        "tool":  "read_behavior_tree",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"read_behavior_tree\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "read_widget_blueprint",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_widget_blueprint\"}"
+                    },
+                    {
+                        "tool":  "add_widget",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_widget\"}"
+                    },
+                    {
+                        "tool":  "read_niagara_system",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_niagara_system\"}"
+                    },
+                    {
+                        "tool":  "set_niagara_parameter",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"set_niagara_parameter\"}"
+                    },
+                    {
+                        "tool":  "read_state_tree",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"read_state_tree\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "create_ik_rig",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"create_ik_rig\"}"
+                    },
+                    {
+                        "tool":  "read_ik_rig",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_ik_rig\"}"
+                    },
+                    {
+                        "tool":  "add_ik_goal",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_ik_goal\"}"
+                    },
+                    {
+                        "tool":  "add_ik_solver",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_ik_solver\"}"
+                    },
+                    {
+                        "tool":  "add_retarget_chain",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_retarget_chain\"}"
+                    },
+                    {
+                        "tool":  "create_ik_retargeter",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"create_ik_retargeter\"}"
+                    },
+                    {
+                        "tool":  "read_ik_retargeter",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_ik_retargeter\"}"
+                    },
+                    {
+                        "tool":  "set_chain_mapping",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"set_chain_mapping\"}"
+                    },
+                    {
+                        "tool":  "create_pose_search_schema",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"create_pose_search_schema\"}"
+                    },
+                    {
+                        "tool":  "create_pose_search_database",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"create_pose_search_database\"}"
+                    },
+                    {
+                        "tool":  "read_pose_search_database",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"read_pose_search_database\"}"
+                    },
+                    {
+                        "tool":  "add_pose_search_animation",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_pose_search_animation\"}"
+                    },
+                    {
+                        "tool":  "add_behavior_tree_nodes",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_behavior_tree_nodes\"}"
+                    },
+                    {
+                        "tool":  "add_anim_bp_state_machine",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_anim_bp_state_machine\"}"
+                    },
+                    {
+                        "tool":  "add_niagara_emitter",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_niagara_emitter\"}"
+                    },
+                    {
+                        "tool":  "set_physics_simulation",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "set_collision_profile",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "add_physics_constraint",
+                        "pass":  false,
+                        "detail":  "{\"success\":false,\"stub\":true,\"error\":\"Tool not implemented yet in UnrealDirectMcp\",\"tool\":\"add_physics_constraint\"}"
+                    },
+                    {
+                        "tool":  "add_spline_point",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "set_spline_point",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "remove_spline_point",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "get_spline_info",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı."
+                    },
+                    {
+                        "tool":  "set_spline_closed",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "set_spline_point_type",
+                        "pass":  false,
+                        "detail":  "Uzak sunucu hata döndürdü: (400) Hatalı İstek."
+                    },
+                    {
+                        "tool":  "create_game_mode",
+                        "pass":  true,
+                        "detail":  "{\"success\":true,\"tool\":\"create_game_mode\",\"message\":\"\"}"
+                    },
+                    {
+                        "tool":  "create_player_controller",
+                        "pass":  false,
+                        "detail":  "Temel alınan bağlantı kapatıldı: Canlı tutulacağı beklenen bir bağlantı sunucu tarafından kapatıldı."
+                    },
+                    {
+                        "tool":  "create_game_state",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_player_state",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_hud",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "read_resource",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "open_level",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "save_level",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "get_level_info",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_basic_level",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_light_rig",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_grid_layout",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_ring_layout",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_landscape",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "set_landscape_material",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "get_landscape_info",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "add_foliage_type",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "paint_foliage",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "erase_foliage",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "get_foliage_stats",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "get_replication_info",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "set_replication_settings",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "set_net_dormancy",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "get_world_partition_info",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "load_world_partition_region",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "undo",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "redo",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_gameplay_ability",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_gameplay_effect",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "create_attribute_set",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "list_gameplay_abilities",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "list_gameplay_effects",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "list_attribute_sets",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "get_gas_info",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_teleport_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_spawn_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_destroy_actor",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_get_property",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_set_property",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_set_blackboard_key",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_get_blackboard_key",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_move_ai_to",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_stop_ai",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_get_game_state",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_list_actors",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "pie_console_command",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_set_breakpoint",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_remove_breakpoint",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_list_breakpoints",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_get_watch_values",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_add_watch",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_fix_broken_references",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_fix_deprecated_nodes",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "bp_find_unconnected_pins",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "find_circular_dependencies",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "generate_3d_model_meshy",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "generate_texture_meshy",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    },
+                    {
+                        "tool":  "generate_3d_model_tripo",
+                        "pass":  false,
+                        "detail":  "Uzak sunucuya bağlanılamıyor"
+                    }
+                ]
+}

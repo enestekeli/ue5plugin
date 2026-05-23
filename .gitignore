@@ -1,0 +1,8 @@
+Binaries/
+Intermediate/
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.pdb

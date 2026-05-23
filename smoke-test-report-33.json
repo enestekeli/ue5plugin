@@ -1,0 +1,175 @@
+﻿{
+    "summary":  {
+                    "total":  33,
+                    "pass":  33,
+                    "fail":  0,
+                    "timestamp":  "2026-05-10T17:49:16"
+                },
+    "results":  [
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "duplicate_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_level_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_level_actors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "transform_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rename_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "attach_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "detach_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "select_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_actor_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_actor_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_project_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "open_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "save_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "execute_python"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_time_of_day"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_world_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_world_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_project_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_project_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "new_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_basic_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_build_configuration"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "list_project_modules"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_map_check_errors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "take_screenshot"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_spline_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_world_partition_info"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_list_actors"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_spawn_actor"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_teleport_actor"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_destroy_actor"
+                    }
+                ]
+}

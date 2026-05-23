@@ -1,0 +1,1045 @@
+﻿{
+    "summary":  {
+                    "total":  207,
+                    "pass":  207,
+                    "fail":  0,
+                    "timestamp":  "2026-05-15T04:35:50"
+                },
+    "results":  [
+                    {
+                        "Detail":  "ok (endpoint warmed after startup)",
+                        "Status":  "PASS",
+                        "Tool":  "initialize"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "duplicate_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_spline_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "write_file"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "transform_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rename_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "attach_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "detach_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "select_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_actor_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_collision_profile"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_physics_simulation"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_net_dormancy"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_replication_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_replication_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_game_mode"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_fog"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_light_properties"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_audio_properties"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "save_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "remove_component"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_spline_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_spline_point"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_spline_point"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_spline_point_type"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_spline_closed"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "remove_spline_point"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "open_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_blueprint_component"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_blueprint_variable"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_control_rig_control"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_data_table_row"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_foliage_type"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_niagara_emitter_to_system"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_sequence_track"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_state_tree_state"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "add_widget_to_viewport"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "apply_material"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "bp_get_compile_errors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "bp_refresh_all_nodes"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "build_lighting"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "build_navigation"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "build_reflection_captures"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "build_virtual_textures"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "clear_graph"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "compile_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "consolidate_assets"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "cook_project"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_anim_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_basic_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_behavior_tree"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_blackboard"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_blueprint_class"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_control_rig"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_data_table"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_editor_utility_widget"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_enum"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_event_dispatcher"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_exponential_height_fog"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_function_graph"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_game_feature_plugin"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_game_mode"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_game_state"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_gameplay_ability"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_gameplay_effect"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_hud"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_input_action"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_input_mapping_context"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_interface"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_landscape"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_light_rig"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_material"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_material_instance"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_nav_mesh_bounds_volume"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_niagara_emitter"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_niagara_system"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_pcg_graph"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_player_controller"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_player_state"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_post_process_volume"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_sequence"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_sky_atmosphere"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_sound_attenuation"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_sound_cue"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_state_tree"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_struct"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_user_widget_asset"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_volumetric_cloud"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_widget"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_widget_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "create_wind_directional_source"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_asset"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_file"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_input_action"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "delete_node"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "disable_game_feature_plugin"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "duplicate_asset"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "edit_blackboard"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "edit_component"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "edit_mapping_context"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "edit_material"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "edit_material_instance"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "enable_game_feature_plugin"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "erase_foliage"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "execute_python"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_assets"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_blueprints"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_input_actions"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_materials"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_orphan_assets"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_pcg_graphs"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_static_meshes"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "find_textures"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "fixup_redirectors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "generate_hlod_clusters"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_actor_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_asset_references"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_blueprint_compile_status"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_build_configuration"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_dependency_tree"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_foliage_stats"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_game_framework_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_landscape_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_level_actors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_level_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_map_check_errors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_navigation_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_physics_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_project_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_project_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_sound_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_world_partition_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_world_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "import_data_table_json"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "inspect_material"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "list_asset_dependencies"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "list_project_modules"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "list_resources"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "load_world_partition_region"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "mount_pak_file"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "move_asset"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "new_level"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "package_project"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "paint_foliage"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "pcg_generate"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_console_command"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_destroy_actor"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_get_game_state"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_get_property"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_list_actors"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_set_property"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_spawn_actor"
+                    },
+                    {
+                        "Detail":  "ok (expected without PIE)",
+                        "Status":  "PASS",
+                        "Tool":  "pie_teleport_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "play_in_editor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "query_navigation_path"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_anim_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_asset"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_behavior_tree"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_data_table"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_file"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_log"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_resource"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_sequence"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "read_state_tree"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rebuild_navigation"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "redo"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "remove_blueprint_component"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "remove_blueprint_variable"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "remove_interface"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rename_asset"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rename_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rename_file"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "reparent_blueprint"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "resave_selected_assets"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "run_automation_tests"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "run_derived_data_cache_commandlet"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "run_editor_utility_widget"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_audio_volume_class"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_cloud_layer_parameters"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_fog_density"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_landscape_material"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_material_parameter_scalar"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_material_parameter_texture"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_material_parameter_vector"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_material_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_post_process"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_post_process_setting"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_project_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_sequence_range"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_sky_atmosphere"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_sky_atmosphere_sun_intensity"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_time_of_day"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_widget_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_wind_intensity"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_world_settings"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "simulate_niagara_system"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_pcg_volume"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_sound"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "stop_pie"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "take_screenshot"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "undo"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "unmount_pak_file"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "validate_assets"
+                    }
+                ]
+}

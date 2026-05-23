@@ -1,0 +1,75 @@
+﻿{
+    "summary":  {
+                    "total":  13,
+                    "pass":  0,
+                    "fail":  13,
+                    "timestamp":  "2026-05-10T17:35:44"
+                },
+    "results":  [
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "initialize"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "spawn_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "duplicate_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "transform_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "rename_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "attach_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "detach_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "select_actor"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "get_actor_property"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "set_actor_property"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "open_level"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "new_level"
+                    },
+                    {
+                        "Detail":  "endpoint not ready",
+                        "Status":  "FAIL",
+                        "Tool":  "create_basic_level"
+                    }
+                ]
+}

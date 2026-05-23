@@ -1,0 +1,55 @@
+﻿{
+    "summary":  {
+                    "total":  9,
+                    "pass":  9,
+                    "fail":  0,
+                    "timestamp":  "2026-05-10T17:40:52"
+                },
+    "results":  [
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "duplicate_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "transform_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "rename_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "attach_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "detach_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "select_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_actor_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "set_actor_property"
+                    }
+                ]
+}

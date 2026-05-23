@@ -1,0 +1,160 @@
+﻿{
+    "summary":  {
+                    "total":  30,
+                    "pass":  6,
+                    "fail":  24,
+                    "timestamp":  "2026-05-10T16:48:00"
+                },
+    "results":  [
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "initialize"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "duplicate_actor"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_level_info"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_level_actors"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "spawn_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "transform_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "duplicate_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "rename_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "attach_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "detach_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "select_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "delete_actor"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "get_actor_property"
+                    },
+                    {
+                        "Detail":  "Uzak sunucu hata döndürdü: (404) Bulunamadı.",
+                        "Status":  "FAIL",
+                        "Tool":  "set_actor_property"
+                    },
+                    {
+                        "Detail":  "ok",
+                        "Status":  "PASS",
+                        "Tool":  "get_project_info"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "save_level"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "execute_python"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "set_time_of_day"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "get_world_settings"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "set_world_settings"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "get_project_settings"
+                    },
+                    {
+                        "Detail":  "İstek durduruldu: İşlem zaman aşımına uğradı.",
+                        "Status":  "FAIL",
+                        "Tool":  "set_project_settings"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "get_build_configuration"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "list_project_modules"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "get_map_check_errors"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "take_screenshot"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "open_level"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "new_level"
+                    },
+                    {
+                        "Detail":  "endpoint not ready before batch",
+                        "Status":  "FAIL",
+                        "Tool":  "create_basic_level"
+                    }
+                ]
+}

@@ -1,0 +1,24 @@
+﻿{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Unreal Direct MCP",
+  "Description": "Direct MCP server plugin for UE5 without external Nwiro dependency.",
+  "Category": "AI",
+  "CreatedBy": "YourTeam",
+  "CanContainContent": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "UnrealDirectMcp",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit"
+    }
+  ],
+  "Plugins": [
+    { "Name": "Niagara", "Enabled": true },
+    { "Name": "IKRig", "Enabled": true },
+    { "Name": "PoseSearch", "Enabled": true },
+    { "Name": "GameplayAbilities", "Enabled": true }
+  ]
+}
